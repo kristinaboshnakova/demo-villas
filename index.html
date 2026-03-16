@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cassia Villas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&family=Kavoon&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="siteLoader" class="site-loader">
+        <div class="site-loader-bg"></div>
+    
+        <div class="site-loader-content">
+            <img src="img/logo.jpg" alt="Cassia Villas Logo" class="site-loader-logo">
+    
+            <h2 class="site-loader-title">
+                <span class="cassia">Cassia</span>
+                <span class="villas">Villas</span>
+            </h2>
+    
+           
+    
+            <div class="site-loader-progress">
+                <span class="site-loader-progress-bar"></span>
+            </div>
+        </div>
+    </div>
+
+<header class="header" id="header">
+    <div class="container nav-container">
+        <a href="#home" class="logo">
+            <img src="img/logo.jpg" alt="Cassia Villas Logo">
+            <span class="logo-text">
+                <span class="cassia">Cassia</span>
+                <span class="villas">Villas</span>
+            </span>
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Начало</a></li>
+                <li><a href="#villas">Вилите</a></li>
+                <li><a href="#amenities">Удобства</a></li>
+              <!--  <li><a href="#services">Услуги</a></li>-->
+                <li><a href="#gallery">Галерия</a></li>
+                <li><a href="#prices">Цени</a></li>
+                <li><a href="#location">Локация</a></li>
+                <li><a href="#booking" class="nav-btn">Резервирай</a></li>
+            </ul>
+        </nav>
+
+        <div class="burger" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</header>
+
+<!-- MOBILE MENU (без лого и име) -->
+<div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-links">
+        <li><a href="#home">Начало</a></li>
+        <li><a href="#villas">Вилите</a></li>
+        <li><a href="#amenities">Удобства</a></li>
+       <!-- <li><a href="#services">Услуги</a></li>-->
+        <li><a href="#gallery">Галерия</a></li>
+        <li><a href="#prices">Цени</a></li>
+        <li><a href="#location">Локация</a></li>
+        <li><a href="#booking" class="mobile-btn">Резервирай</a></li>
+    </ul>
+
+    <div class="mobile-phone">
+        <a href="tel:+359888888888">+359 888 888 888</a>
+    </div>
+</div>
+
+<section id="home" class="hero">
+
+    <div class="hero-slider">
+        <div class="slide active" style="background-image: url('img/cassia\ villas-view.webp');"></div>
+        <div class="slide" style="background-image: url('img/cassia-villas-view1.webp');"></div>
+        <div class="slide" style="background-image: url('img/cassia-villas-view2.webp');"></div>
+    </div>
+
+    <div class="hero-overlay">
+
+        <div class="hero-left">
+
+            <p class="hero-pretitle">
+                Вашата мечтана почивка 
+            </p>
+
+            <h1 class="hero-title">
+                <span class="cassia">Cassia</span>
+                <span class="villas">Villas</span>
+            </h1>
+
+            <div class="hero-location">
+                <div class="location-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="white">
+                        <path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 
+                        9.5c-1.4 0-2.5-1.1-2.5-2.5S10.6 6.5 12 6.5 14.5 7.6 14.5 9 13.4 
+                        11.5 12 11.5z"/>
+                    </svg>
+                </div>
+            
+                <div class="location-text">
+                    <span class="location-main">с. Голямо Дряново</span>
+                    <span class="location-sub">на 12 км от гр. Казанлък</span>
+                </div>
+            </div>
+            <div class="hero-info-group">
+                <div class="hero-info-bubble">
+                    2 напълно <br> оборудвани вили
+                </div>
+                <div class="hero-info-bubble">
+                    До <br> 18 гости
+                </div>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#villas" class="hero-btn secondary">Виж повече за вилите</a>
+                <a href="#booking" class="hero-btn primary">Резервирай</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="villas" class="villas-section">
+
+    <div class="villas-header">
+
+        <h2 class="villas-main-title">
+            <span class="line"></span>
+            ДОБРЕ ДОШЛИ
+            <span class="line"></span>
+        </h2>
+        
+        <div class="villas-subtitle">
+            В НАШИТЕ ВИЛИ
+        </div>
+
+        <p class="villas-intro-text">
+            Вашето райско кътче, съчетаващо домашен уют,
+            модерен лукс и безкрайни забавления
+            за малки и големи.
+        </p>
+
+    </div>
+
+    <div class="villas-grid">
+
+        <div class="villas-item">
+            <div class="villas-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M2 20c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/>
+                    <path d="M6 16V8a4 4 0 0 1 8 0v8"/>
+                </svg>
+            </div>
+            <h3>Отопляем басейн</h3>
+            <p>
+                Потопете се в кристалните води на нашия басейн,
+                който поддържа приятна температура от април до октомври.
+            </p>
+        </div>
+
+        <div class="villas-item">
+            <div class="villas-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <circle cx="12" cy="5" r="2"/>
+                    <path d="M12 7v6l4 4M12 13l-4 4"/>
+                </svg>
+            </div>
+            <h3>Детска площадка</h3>
+            <p>
+                Просторен зелен двор, където децата играят,
+                а вие се наслаждавате на спокойствието.
+            </p>
+        </div>
+
+        <div class="villas-item">
+            <div class="villas-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M4 10h16"/>
+                    <path d="M6 10a6 6 0 0 0 12 0"/>
+                    <path d="M8 16v3M16 16v3"/>
+                </svg>
+            </div>
+            <h3>Барбекю и механа</h3>
+            <p>
+                Автентична атмосфера за незабравими вечери
+                с любимите хора.
+            </p>
+        </div>
+
+        <div class="villas-item">
+            <div class="villas-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M3 10l9-7 9 7"/>
+                    <path d="M5 10v10h14V10"/>
+                </svg>
+            </div>
+            <h3>2 Луксозни вили</h3>
+            <p>
+                Две напълно оборудвани вили,
+                посрещащи комфортно до 18 гости.
+            </p>
+        </div>
+
+    </div>
+
+    <section class="villas-showcase">
+
+        <!-- LEFT SIDE - IMAGE COLLAGE -->
+        <div class="villas-collage">
+    
+            <div class="collage-item item-1">
+                <img src="img/bbq-summergarden.webp" alt="">
+            </div>
+    
+            <div class="collage-item item-2">
+                <img src="img/cassia-villas-view2.webp" alt="">
+            </div>
+    
+            <div class="collage-item item-3">
+                <img src="img/night-villas.webp" alt="">
+            </div>
+    
+            <div class="collage-item item-4">
+                <img src="img/pool.webp" alt="">
+            </div>
+    
+        </div>
+    
+        <!-- RIGHT SIDE - PREMIUM TEXT -->
+        <div class="villas-info">
+    
+            <span class="section-label">Луксозно усещане</span>
+    
+            <h2>Комплекс Casia Villas</h2>
+    
+            <p class="lead">
+                Търсите идеалното място за бягство от града,
+                където да съберете цялото семейство
+                и да създадете незабравими спомени?
+            </p>
+    
+            <p>
+                Комплекс <strong>Casia Villas</strong> в китното
+                с. Голямо Дряново е вашето райско кътче,
+                съчетаващо домашен уют, модерен лукс
+                и безкрайни забавления за малки и големи.
+            </p>
+    
+            <div class="divider"></div>
+    
+            <h3>Какво ви предлагаме</h3>
+    
+            <ul class="villa-features">
+                <li>8 уютни спални за спокоен сън</li>
+                <li>Просторен хол с разтегателен диван и модерна кухня</li>
+                <li>Големи веранди – кафе сутрин, вечеря под звездите</li>
+            </ul>
+    
+        </div>
+    
+    </section>
+    
+    </section>
+    
+
+</section>
+<section id="amenities" class="amenities-section">
+
+    <div class="amenities-header">
+        <h2 class="amenities-main-title">
+            <span class="line"></span>
+            УДОБСТВА
+            <span class="line"></span>
+        </h2>
+
+        <div class="amenities-subtitle">
+            ВСИЧКО, ОТ КОЕТО ИМАТЕ НУЖДА
+        </div>
+
+        <p class="amenities-intro-text">
+            В Cassia Villas ще откриете простор, комфорт и удобства,
+            създадени за спокойна семейна почивка, весели вечери
+            и незабравими мигове сред природата.
+        </p>
+    </div>
+
+    <div class="amenities-wrapper">
+
+        <!-- LEFT COLUMN -->
+        <div class="amenities-column">
+
+            <div class="amenities-card large">
+                <span class="amenities-label">Комфорт и уют</span>
+                <h3>Всичко необходимо за пълноценна почивка</h3>
+                <p>
+                    Просторен хол с удобен разтегателен диван и модерна кухня,
+                    където да приготвяте любимите си ястия.
+                </p>
+                <p>
+                    Големи веранди, идеални за сутрешното ви кафе
+                    или вечеря под звездите.
+                </p>
+            </div>
+
+            <div class="amenities-card">
+                <span class="amenities-label">За цялото семейство</span>
+                <h3>Забавления и приятни моменти</h3>
+
+                <ul class="amenities-list">
+                    <li>
+                        <strong>Отопляем плувен басейн</strong> – потопете се в кристалните води
+                        на басейна, който поддържа приятна температура от април до октомври.
+                    </li>
+                    <li>
+                        <strong>Детска площадка</strong> – голям зелен двор,
+                        където децата могат да играят на воля, докато вие релаксирате.
+                    </li>
+                    <li>
+                        <strong>Барбекю и механа</strong> – идеалното място за вкусна вечеря
+                        и незабравими моменти с любимите хора.
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="amenities-column">
+
+            <div class="amenities-highlight">
+                <div class="highlight-badge">Комфорт за до 18 гости</div>
+                <h3>Пространство, създадено за големи компании</h3>
+                <p>
+                    Двете вили предлагат отлични условия за семейни събирания,
+                    празници с приятели и специални поводи, като съчетават уютни
+                    вътрешни пространства, голям двор и удобства за малки и големи.
+                </p>
+            </div>
+
+            <div class="amenities-card">
+                <span class="amenities-label">Какво получавате</span>
+
+                <div class="amenities-features-grid">
+                    <div class="feature-box">2 вили с общо 8 спални</div>
+                    <div class="feature-box">Хол с разтегателен диван във всяка вила</div>
+                    <div class="feature-box">4 бани с тоалетна</div>
+                    <div class="feature-box">2 напълно оборудвани кухни</div>
+                    <div class="feature-box">2 просторни веранди</div>
+                    <div class="feature-box">2 бебешки кошарки и столчета за хранене при необходимост</div>
+                    <div class="feature-box">Механа</div>
+                    <div class="feature-box">Барбекю зона</div>
+                    <div class="feature-box">Детска площадка с баскетболен кош</div>
+                    <div class="feature-box">Паркинг за 8 автомобила</div>
+                    <div class="feature-box">Просторен двор</div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="gallery" class="gallery-section">
+
+    <div class="gallery-header">
+        <h2 class="gallery-main-title">
+            <span class="line"></span>
+            ГАЛЕРИЯ
+            <span class="line"></span>
+        </h2>
+
+        <div class="gallery-subtitle">
+            МИГОВЕ ОТ CASSIA VILLAS
+        </div>
+
+        <p class="gallery-intro-text">
+            Разгледайте атмосферата на Cassia Villas – уютни интериори,
+            просторни веранди, красив двор, басейн и кътчета за споделени мигове.
+        </p>
+    </div>
+
+    <div class="gallery-grid">
+
+        <a href="img/cassia-villas-pool.webp" class="gallery-item item-large" data-caption="Басейн и двете вили">
+            <img src="img/cassia-villas-pool.webp" alt="Басейн и двете вили">
+            <div class="gallery-overlay">
+                <span>Басейн и двете вили</span>
+            </div>
+        </a>
+
+        <a href="img/cassia-villas-view1.webp" class="gallery-item item-tall" data-caption="Изглед към вилата и барбекю зоната">
+            <img src="img/cassia-villas-view1.webp" alt="Изглед към вилата и барбекю зоната">
+            <div class="gallery-overlay">
+                <span>Изглед към вилата</span>
+            </div>
+        </a>
+
+        <a href="img/pool.webp" class="gallery-item" data-caption="Басейн">
+            <img src="img/pool.webp" alt="Басейн">
+            <div class="gallery-overlay">
+                <span>Басейн</span>
+            </div>
+        </a>
+
+        <a href="img/pool-from-high.webp" class="gallery-item" data-caption="Басейн от високо">
+            <img src="img/pool-from-high.webp" alt="Басейн от високо">
+            <div class="gallery-overlay">
+                <span>Басейн от високо</span>
+            </div>
+        </a>
+
+        <a href="img/cassia-villas-view2.webp" class="gallery-item item-wide" data-caption="Панорамна гледка към комплекса">
+            <img src="img/cassia-villas-view2.webp" alt="Панорамна гледка към комплекса">
+            <div class="gallery-overlay">
+                <span>Панорамна гледка</span>
+            </div>
+        </a>
+
+        <a href="img/cassia villas-view.webp" class="gallery-item" data-caption="Вход и паркинг">
+            <img src="img/cassia villas-view.webp" alt="Вход и паркинг">
+            <div class="gallery-overlay">
+                <span>Вход и паркинг</span>
+            </div>
+        </a>
+
+        <a href="img/cassia-villas-parking.webp" class="gallery-item item-wide" data-caption="Фасада и паркинг">
+            <img src="img/cassia-villas-parking.webp" alt="Фасада и паркинг">
+            <div class="gallery-overlay">
+                <span>Фасада и паркинг</span>
+            </div>
+        </a>
+
+        <a href="img/bbq.webp" class="gallery-item" data-caption="Барбекю кът">
+            <img src="img/bbq.webp" alt="Барбекю кът">
+            <div class="gallery-overlay">
+                <span>Барбекю кът</span>
+            </div>
+        </a>
+
+        <a href="img/bbq-summergarden.webp" class="gallery-item" data-caption="Барбекю зона и лятна градина">
+            <img src="img/bbq-summergarden.webp" alt="Барбекю зона и лятна градина">
+            <div class="gallery-overlay">
+                <span>Барбекю зона</span>
+            </div>
+        </a>
+
+        <a href="img/mehana.webp" class="gallery-item item-wide" data-caption="Механа за уютни вечери">
+            <img src="img/mehana.webp" alt="Механа за уютни вечери">
+            <div class="gallery-overlay">
+                <span>Механа</span>
+            </div>
+        </a>
+
+        <a href="img/kids-activities.webp" class="gallery-item item-tall" data-caption="Детска площадка и баскетболен кош">
+            <img src="img/kids-activities.webp" alt="Детска площадка и баскетболен кош">
+            <div class="gallery-overlay">
+                <span>Детска площадка</span>
+            </div>
+        </a>
+
+        <a href="img/night-villas.webp" class="gallery-item item-large" data-caption="Вечерна атмосфера">
+            <img src="img/night-villas.webp" alt="Вечерна атмосфера">
+            <div class="gallery-overlay">
+                <span>Вечерна атмосфера</span>
+            </div>
+        </a>
+
+        <a href="img/living-room.webp" class="gallery-item" data-caption="Трапезария и хол">
+            <img src="img/living-room.webp" alt="Трапезария и хол">
+            <div class="gallery-overlay">
+                <span>Трапезария и хол</span>
+            </div>
+        </a>
+
+        <a href="img/living-room-kitchen.webp" class="gallery-item item-wide" data-caption="Просторен хол и модерна кухня">
+            <img src="img/living-room-kitchen.webp" alt="Просторен хол и модерна кухня">
+            <div class="gallery-overlay">
+                <span>Хол и кухня</span>
+            </div>
+        </a>
+
+        <a href="img/kitchen.webp" class="gallery-item" data-caption="Напълно оборудвана кухня">
+            <img src="img/kitchen.webp" alt="Напълно оборудвана кухня">
+            <div class="gallery-overlay">
+                <span>Кухня</span>
+            </div>
+        </a>
+
+        <a href="img/koridor.webp" class="gallery-item" data-caption="Интериорен детайл">
+            <img src="img/koridor.webp" alt="Интериорен детайл">
+            <div class="gallery-overlay">
+                <span>Интериорен детайл</span>
+            </div>
+        </a>
+
+        <a href="img/decor.webp" class="gallery-item" data-caption="Детайли с усещане за уют">
+            <img src="img/decor.webp" alt="Детайли с усещане за уют">
+            <div class="gallery-overlay">
+                <span>Уютни детайли</span>
+            </div>
+        </a>
+
+        <a href="img/bedroom.webp" class="gallery-item" data-caption="Спалня">
+            <img src="img/bedroom.webp" alt="Спалня">
+            <div class="gallery-overlay">
+                <span>Спалня</span>
+            </div>
+        </a>
+
+        <a href="img/bedroom1.webp" class="gallery-item" data-caption="Уютна спалня">
+            <img src="img/bedroom1.webp" alt="Уютна спалня">
+            <div class="gallery-overlay">
+                <span>Уютна спалня</span>
+            </div>
+        </a>
+
+        <a href="img/bedroom2.webp" class="gallery-item" data-caption="Комфортна спалня">
+            <img src="img/bedroom2.webp" alt="Комфортна спалня">
+            <div class="gallery-overlay">
+                <span>Комфортна спалня</span>
+            </div>
+        </a>
+
+    </div>
+
+    <div class="gallery-footer">
+        <a href="#booking" class="gallery-btn">Резервирай своя престой</a>
+    </div>
+
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Затвори">&times;</button>
+
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Предишна снимка">
+        &#10094;
+    </button>
+
+    <div class="lightbox-content">
+        <img src="" alt="" id="lightboxImage">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Следваща снимка">
+        &#10095;
+    </button>
+</div>
+
+
+<section id="prices" class="pricing-section">
+
+    <div class="pricing-header">
+        <h2 class="pricing-main-title">
+            <span class="line"></span>
+            ЦЕНИ
+            <span class="line"></span>
+        </h2>
+
+        <div class="pricing-subtitle">
+            ИЗБЕРЕТЕ ПОДХОДЯЩИЯ ВАРИАНТ ЗА ВАШИЯ ПРЕСТОЙ
+        </div>
+
+        <p class="pricing-intro-text">
+            Предлагаме възможност за наемане на една къща или на целия комплекс,
+            според броя гости и продължителността на вашата почивка.
+        </p>
+    </div>
+
+    <div class="pricing-grid">
+
+        <div class="price-card featured">
+            <div class="price-top">
+                <span class="price-label">Целият комплекс</span>
+                <span class="price-badge">16+4 гости</span>
+            </div>
+
+            <h3>Пълно уединение и максимален комфорт</h3>
+
+            <div class="price-value">
+                <span class="number">400</span>
+                <span class="currency">€ / вечер</span>
+            </div>
+
+            <p class="price-desc">
+                Цена за наемане на целия комплекс с капацитет до 16+4 души.
+            </p>
+
+            <ul class="price-features">
+                <li>Минимален престой: 2 нощувки</li>
+                <li>Подходящо за големи компании и семейни събирания</li>
+                <li>Достъп до всички удобства в комплекса</li>
+            </ul>
+
+            <a href="#booking" class="price-btn">Изпрати запитване</a>
+        </div>
+
+        <div class="price-card">
+            <div class="price-top">
+                <span class="price-label">Една къща</span>
+                <span class="price-badge">самостоятелно наемане</span>
+            </div>
+
+            <h3>Идеален избор за по-малка компания</h3>
+
+            <div class="price-value">
+                <span class="number">280</span>
+                <span class="currency">€ / вечер</span>
+            </div>
+
+            <p class="price-desc">
+                Цена за наемане само на една къща от комплекса.
+            </p>
+
+            <ul class="price-features">
+                <li>Минимален престой: 3 нощувки</li>
+                <li>Уют, простор и пълноценна почивка</li>
+                <li>Подходящо за семейства и приятелски компании</li>
+            </ul>
+
+            <a href="#booking" class="price-btn">Изпрати запитване</a>
+        </div>
+
+    </div>
+
+    <div class="pricing-note">
+        Посочените цени са на вечер и важат при минимален престой според избрания вариант.
+        За повече информация и свободни дати, свържете се с нас.
+    </div>
+
+</section>
+
+<section id="location" class="location-section">
+
+    <div class="location-header">
+        <h2 class="location-main-title">
+            <span class="line"></span>
+            ЛОКАЦИЯ
+            <span class="line"></span>
+        </h2>
+
+        <div class="location-subtitle">
+            ЛЕСЕН ДОСТЪП, СПОКОЙСТВИЕ И КРАСИВИ МЕСТА НАОКОЛО
+        </div>
+
+        <p class="location-intro-text">
+            Cassia Villas се намира в с. Голямо Дряново, само на 12 км от гр. Казанлък —
+            чудесна отправна точка за спокойна почивка и разходки до едни от
+            най-интересните места в района.
+        </p>
+    </div>
+
+    <div class="location-top">
+
+        <div class="location-map-card">
+            <div class="location-card-label">Google Maps</div>
+
+            <div class="location-map-wrap">
+                <iframe
+                    src="https://www.google.com/maps?q=%D1%81.%20%D0%93%D0%BE%D0%BB%D1%8F%D0%BC%D0%BE%20%D0%94%D1%80%D1%8F%D0%BD%D0%BE%D0%B2%D0%BE,%20%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F&z=13&output=embed"
+                    width="100%"
+                    height="100%"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+
+        <div class="location-contact-card">
+            <div class="location-card-label">Контакти</div>
+
+            <h3>Свържете се с нас</h3>
+
+            <p class="location-contact-text">
+                За свободни дати, въпроси и резервации можете да се свържете с нас
+                по телефон или чрез Facebook.
+            </p>
+
+            <div class="contact-list">
+
+                <a href="tel:+359888888888" class="contact-item">
+                    <span class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8 9.91a16 16 0 0 0 6.09 6.09l1.46-1.24a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <strong>Телефон</strong>
+                        <span>+359 888 888 888</span>
+                    </div>
+                </a>
+            
+                <a href="tel:+359888888888" class="contact-item">
+                    <span class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20a1 1 0 0 1-1 1C10.07 21 3 13.93 3 5a1 1 0 0 1 1-1h3.5c.55 0 1 .45 1 1 0 1.24.2 2.45.57 3.57.12.35.03.75-.24 1.02l-2.21 2.2z"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <strong>Обади се сега</strong>
+                        <span>Бърз контакт за резервация</span>
+                    </div>
+                </a>
+            
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                    <span class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.19 2.23.19v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <strong>Facebook</strong>
+                        <span>Пишете ни във Facebook</span>
+                    </div>
+                </a>
+            
+            </div>
+
+            <div class="location-address-box">
+                <strong>Адрес</strong>
+                <p>с. Голямо Дряново, на 12 км от гр. Казанлък</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="nearby-section">
+        <div class="nearby-heading">
+            <span class="location-card-label">Какво да посетите наблизо</span>
+            <h3>Забележителности в района</h3>
+            <p>
+                По време на престоя си можете да съчетаете почивката с посещение
+                на емблематични места в района на Казанлък и Стара планина.
+            </p>
+        </div>
+
+        <div class="nearby-grid">
+
+            <div class="nearby-card">
+                <h4>Казанлък и Тракийската гробница</h4>
+                <p>
+                    Разходете се в историческия град Казанлък и посетете
+                    прочутата Тракийска гробница — един от символите на региона.
+                </p>
+            </div>
+
+            <div class="nearby-card">
+                <h4>Етнографски комплекс „Дамасцена“</h4>
+                <p>
+                    Красиво място, което съчетава розоварна, история, архитектура
+                    и атмосфера, характерна за Долината на розите.
+                </p>
+            </div>
+
+            <div class="nearby-card">
+                <h4>Аквапарк „Waterland“</h4>
+                <p>
+                    Отличен избор за летни водни приключения и забавления
+                    за малки и големи.
+                </p>
+            </div>
+
+            <div class="nearby-card">
+                <h4>Язовир „Копринка“</h4>
+                <p>
+                    Подходящ за разходка, красиви гледки и моменти на спокойствие
+                    сред природата.
+                </p>
+            </div>
+
+            <div class="nearby-card">
+                <h4>Паметникът Шипка</h4>
+                <p>
+                    Едно от най-значимите исторически места в България,
+                    с впечатляващи гледки и силно въздействаща атмосфера.
+                </p>
+            </div>
+
+            <div class="nearby-card">
+                <h4>Бузлуджа</h4>
+                <p>
+                    Емблематична локация в планината, известна със своята
+                    архитектура и панорамни гледки.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<section id="booking" class="booking-section">
+
+    <div class="booking-header">
+        <h2 class="booking-main-title">
+            <span class="line"></span>
+            РЕЗЕРВАЦИЯ
+            <span class="line"></span>
+        </h2>
+
+        <div class="booking-subtitle">
+            ИЗБЕРЕТЕ ПЕРИОДА ЗА ВАШИЯ ПРЕСТОЙ
+        </div>
+
+        <p class="booking-intro-text">
+            Изберете начална и крайна дата от календара, след което ни изпратете
+            запитване чрез контактната форма.
+        </p>
+    </div>
+
+    <div class="booking-wrapper">
+
+        <div class="booking-calendar-card">
+            <div class="booking-card-label">Календар</div>
+
+            <div class="calendar-top">
+                <button type="button" class="calendar-nav" id="prevMonth" aria-label="Предишен месец">
+                    &#10094;
+                </button>
+
+                <h3 id="calendarMonth"></h3>
+
+                <button type="button" class="calendar-nav" id="nextMonth" aria-label="Следващ месец">
+                    &#10095;
+                </button>
+            </div>
+
+            <div class="calendar-weekdays">
+                <span>Пн</span>
+                <span>Вт</span>
+                <span>Ср</span>
+                <span>Чт</span>
+                <span>Пт</span>
+                <span>Сб</span>
+                <span>Нд</span>
+            </div>
+
+            <div class="calendar-grid" id="calendarDays"></div>
+
+            <div class="selected-dates-box">
+                <div class="selected-date-item">
+                    <strong>Настаняване</strong>
+                    <span id="checkinText">Не е избрана дата</span>
+                </div>
+
+                <div class="selected-date-item">
+                    <strong>Напускане</strong>
+                    <span id="checkoutText">Не е избрана дата</span>
+                </div>
+            </div>
+
+            <p class="calendar-help-text">
+                Изберете първо начална дата, след това крайна дата.
+            </p>
+        </div>
+
+        <div class="booking-form-card">
+            <div class="booking-card-label">Контактна форма</div>
+
+            <h3>Изпратете запитване</h3>
+
+            <form class="booking-form" id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullName">Име и фамилия</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="Вашето име" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Телефон</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+359..." required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Имейл</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Брой гости</label>
+                        <input type="number" id="guests" name="guests" min="1" max="20" placeholder="Напр. 8">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="checkin">Настаняване</label>
+                        <input type="text" id="checkin" name="checkin" readonly placeholder="Изберете от календара">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="checkout">Напускане</label>
+                        <input type="text" id="checkout" name="checkout" readonly placeholder="Изберете от календара">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Съобщение</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Напишете допълнителна информация за престоя, брой гости, повод или въпроси..."></textarea>
+                </div>
+
+                <button type="submit" class="booking-submit-btn">
+                    Изпрати запитване
+                </button>
+            </form>
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer class="footer-section">
+
+    <div class="footer-overlay"></div>
+
+    <div class="footer-content">
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <div class="footer-logo-wrap">
+                    <img src="img/logo.jpg" alt="Cassia Villas Logo" class="footer-logo">
+                </div>
+            
+                <p>
+                    Място за спокойствие, уют и незабравими моменти
+                    сред природата.
+                </p>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="#home">Начало</a></li>
+                    <li><a href="#villas">Вилите</a></li>
+                    <li><a href="#amenities">Удобства</a></li>
+                    <li><a href="#gallery">Галерия</a></li>
+                    <li><a href="#prices">Цени</a></li>
+                    <li><a href="#booking">Резервация</a></li>
+                    <li><a href="#location">Локация</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Контакти</h4>
+                <a href="tel:+359888888888">+359 888 888 888</a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook страница</a>
+                <p>с. Голямо Дряново, на 12 км от гр. Казанлък</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Cassia Villas. Всички права запазени.</p>
+        </div>
+    </div>
+
+</footer>
+
+
+<button id="scrollTopBtn" class="scroll-top-btn" aria-label="Нагоре">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 15l-6-6-6 6"/>
+    </svg>
+</button>
+<script src="script.js"></script>
+</body>
+</html>
